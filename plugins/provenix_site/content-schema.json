@@ -10,7 +10,7 @@
     "key": "about_001",
     "group": "about",
     "section": "Page title and accessibility",
-    "label": "Browser title: About us — Provenix",
+    "label": "Browser title: About us — Derivara",
     "type": "text"
   },
   {
@@ -80,7 +80,7 @@
     "key": "about_011",
     "group": "about",
     "section": "Page content",
-    "label": "Paragraph: Provenix turns SQL into a connected view of sources, transformations, and outputs. Ou",
+    "label": "Paragraph: Derivara turns SQL into a connected view of sources, transformations, and outputs. Ou",
     "type": "textarea"
   },
   {
@@ -185,7 +185,7 @@
     "key": "contact_001",
     "group": "contact",
     "section": "Page title and accessibility",
-    "label": "Browser title: Contact us — Provenix",
+    "label": "Browser title: Contact us — Derivara",
     "type": "text"
   },
   {
@@ -213,7 +213,7 @@
     "key": "contact_005",
     "group": "contact",
     "section": "Page introduction",
-    "label": "Paragraph: Curious about Provenix? Tell us what you’re working on. We’d love to understand your ",
+    "label": "Paragraph: Curious about Derivara? Tell us what you’re working on. We’d love to understand your ",
     "type": "textarea"
   },
   {
@@ -234,7 +234,7 @@
     "key": "contact_008",
     "group": "contact",
     "section": "Contact details and form",
-    "label": "Section heading: to Provenix.",
+    "label": "Section heading: to Derivara.",
     "type": "text"
   },
   {
@@ -427,17 +427,10 @@
     "type": "text"
   },
   {
-    "key": "inc_footer_001",
-    "group": "shared",
-    "section": "Footer",
-    "label": "Text: PX",
-    "type": "text"
-  },
-  {
     "key": "inc_footer_002",
     "group": "shared",
     "section": "Footer",
-    "label": "Text: provenix.",
+    "label": "Brand name: Derivara",
     "type": "text"
   },
   {
@@ -486,7 +479,7 @@
     "key": "inc_footer_010",
     "group": "shared",
     "section": "Footer",
-    "label": "Text: Provenix. All rights reserved.",
+    "label": "Text: Derivara. All rights reserved.",
     "type": "text"
   },
   {
@@ -500,7 +493,7 @@
     "key": "inc_head_001",
     "group": "shared",
     "section": "Search engine description",
-    "label": "Content: Provenix makes SQL lineage understandable. Explore where your data comes from, how it",
+    "label": "Content: Derivara makes SQL lineage understandable. Explore where your data comes from, how it",
     "type": "textarea"
   },
   {
@@ -514,21 +507,14 @@
     "key": "inc_header_002",
     "group": "shared",
     "section": "Navigation",
-    "label": "Aria label: Provenix home",
-    "type": "text"
-  },
-  {
-    "key": "inc_header_003",
-    "group": "shared",
-    "section": "Navigation",
-    "label": "Text: PX",
+    "label": "Aria label: Derivara home",
     "type": "text"
   },
   {
     "key": "inc_header_004",
     "group": "shared",
     "section": "Navigation",
-    "label": "Text: provenix",
+    "label": "Brand name: Derivara",
     "type": "text"
   },
   {
@@ -591,7 +577,7 @@
     "key": "services_001",
     "group": "services",
     "section": "Page title and accessibility",
-    "label": "Browser title: Services & capabilities — Provenix",
+    "label": "Browser title: Services & capabilities — Derivara",
     "type": "text"
   },
   {
@@ -619,7 +605,7 @@
     "key": "services_005",
     "group": "services",
     "section": "Page introduction",
-    "label": "Paragraph: Explore how Provenix helps teams investigate SQL, follow dependencies, and communicat",
+    "label": "Paragraph: Explore how Derivara helps teams investigate SQL, follow dependencies, and communicat",
     "type": "textarea"
   },
   {
@@ -864,7 +850,7 @@
     "key": "sommaire_001",
     "group": "home",
     "section": "Page title and accessibility",
-    "label": "Browser title: Provenix — Clarity behind every column",
+    "label": "Browser title: Derivara — Clarity behind every column",
     "type": "text"
   },
   {
@@ -899,7 +885,7 @@
     "key": "sommaire_006",
     "group": "home",
     "section": "Hero",
-    "label": "Paragraph: Connect the dots between your SQL, your transformations, and your metrics. Provenix h",
+    "label": "Paragraph: Connect the dots between your SQL, your transformations, and your metrics. Derivara h",
     "type": "textarea"
   },
   {
@@ -913,7 +899,7 @@
     "key": "sommaire_008",
     "group": "home",
     "section": "Hero",
-    "label": "Link label: Meet Provenix",
+    "label": "Link label: Meet Derivara",
     "type": "text"
   },
   {
@@ -1144,14 +1130,14 @@
     "key": "sommaire_065",
     "group": "home",
     "section": "Our approach",
-    "label": "Paragraph: Provenix brings the logic buried in SQL into view, helping teams investigate unfamili",
+    "label": "Paragraph: Derivara brings the logic buried in SQL into view, helping teams investigate unfamili",
     "type": "textarea"
   },
   {
     "key": "sommaire_066",
     "group": "home",
     "section": "Our approach",
-    "label": "Link label: The thinking behind Provenix",
+    "label": "Link label: The thinking behind Derivara",
     "type": "text"
   },
   {

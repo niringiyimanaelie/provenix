@@ -3,6 +3,7 @@ import http.cookiejar
 import json
 import time
 import uuid
+from pathlib import Path
 from email import policy
 from email.parser import BytesParser
 import urllib.parse
@@ -88,7 +89,9 @@ def main():
     assert inbox()["total"] == start + 1
     message = inbox()["messages"][0]
     assert message["ReplyTo"][0]["Address"] == "browser-visitor@example.invalid"
-    assert message["To"][0]["Address"] == "info@getprovenix.com"
+    assert message["To"][0]["Address"] == json.loads(
+        (Path(__file__).resolve().parents[1] / "plugins/provenix_site/initial-content.json").read_text(encoding="utf-8")
+    )["contact_email"]
     assert message["From"]["Address"] != "browser-visitor@example.invalid"
     with urllib.request.urlopen("http://127.0.0.1:8025/api/v1/message/" + message["ID"] + "/raw", timeout=10) as response:
         parsed = BytesParser(policy=policy.default).parsebytes(response.read())
@@ -98,7 +101,8 @@ def main():
         assert not parsed[header].defects, (header, parsed[header].defects)
     assert len(parsed["Reply-To"].addresses) == 1
     assert parsed["Reply-To"].addresses[0].addr_spec == "browser-visitor@example.invalid"
-    assert parsed["From"].addresses[0].addr_spec == "info@getprovenix.com"
+    assert parsed["From"].addresses[0].addr_spec == message["From"]["Address"]
+    assert parsed["From"].addresses[0].display_name == "Derivara"
     print("PASS SMTP delivery and raw MIME headers: one visitor Reply-To, business From, separate valid headers")
     html = post(client, form, content)
     assert "already been submitted" in html

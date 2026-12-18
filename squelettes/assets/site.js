@@ -1,4 +1,4 @@
-const settings = document.querySelector("script[data-provenix]")?.dataset || {};
+const settings = document.querySelector("script[data-site]")?.dataset || {};
 const toggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector("#navigation");
 toggle?.addEventListener("click", () => {

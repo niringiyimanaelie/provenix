@@ -1,8 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Derivara logo</title>
   <defs>
-    <linearGradient id="p" x2="1" y2="1">
-      <stop stop-color="#7c3aed"/><stop offset="1" stop-color="#4f46e5"/>
+    <linearGradient id="purple" x1="0" y1="1" x2="0.9" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#402C91"/>
+      <stop offset="0.5" stop-color="#6030B2"/>
+      <stop offset="1" stop-color="#8032D4"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="16" fill="url(#p)"/><text x="32" y="41" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="27" fill="white">PX</text>
+  <rect x="8" y="8" width="496" height="496" rx="115" fill="url(#purple)"/>
+  <g fill="#FFFFFF">
+    <path fill-rule="evenodd" d="M204 173 L212 173 L237 187 L237 344 L211 344 L205 329 C196 341 183 347 167 347 C140 347 123 324 123 287 C123 247 142 219 174 219 C187 219 197 224 204 233 Z M205 255 C200 250 192 247 184 247 C166 247 156 262 156 285 C156 307 163 320 179 320 C195 320 205 307 205 284 Z"/>
+    <path d="M280 235 L305 221 L331 260 L355 221 L381 235 L352 282 L395 344 L356 344 L330 303 L305 344 L267 344 L310 282 Z"/>
+    <path d="M331 162 L353 184 L331 206 L309 184 Z"/>
+  </g>
 </svg>

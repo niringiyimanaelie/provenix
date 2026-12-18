@@ -195,7 +195,7 @@
     {
       "role": "about_mission",
       "section": "about",
-      "label": "Why we are building Provenix",
+      "label": "Why we are building Derivara",
       "fields": {
         "surtitre": {
           "keys": ["about_006"],
@@ -278,7 +278,7 @@
     {
       "role": "about_today",
       "section": "about",
-      "label": "Where Provenix is today",
+      "label": "Where Derivara is today",
       "fields": {
         "surtitre": {
           "keys": ["about_020"],

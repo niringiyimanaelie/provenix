@@ -1,4 +1,4 @@
-# Provenix public website
+# Derivara public website
 
 The marketing website runs on the existing SPIP installation. The Python/React product in `E:\Documents\GitHub\engine` remains a separate application.
 
@@ -41,13 +41,13 @@ Main content is stored in **`spip_articles`**, organized by **`spip_rubriques`**
 
 The shared-settings editor requires an unrestricted administrator and uses SPIP's signed CVT forms. Native article permissions apply to the article editor. Native article edits and settings saves invalidate public caches automatically. Database backups preserve all content.
 
-Custom templates in `squelettes/` contain layout and CMS field references. Shared navigation, metadata, footer, and call-to-action use `inc-*.html`. Styles, navigation behavior, contact form behavior, and the PX favicon are in `squelettes/assets/`. The original CSS and layout are preserved. Decorative icons, diagram connectors, and page routing remain theme code.
+Custom templates in `squelettes/` contain layout and CMS field references. Shared navigation, metadata, footer, and call-to-action use `inc-*.html`. Styles, navigation behavior, contact form behavior, and the SVG brand icon are in `squelettes/assets/`. The original CSS and layout are preserved. Decorative icons, diagram connectors, and page routing remain theme code.
 
 ## CMS plugin
 
 The local `plugins/provenix_site/` plugin supplies the content directory, settings editor, native-article bindings, and installation migrations. Keep this plugin active. `article-plan.json` defines the initial content-to-article migration. `initial-content.json` is an installation seed only: public pages read the database, and never fall back to these seed values. Reinstalling preserves existing editorial values and articles. Uninstalling also preserves them.
 
-For another SPIP installation, copy the theme and plugin, then enable **Provenix website content** under plugin management. Alternatively, run `C:\xampp\php\php.exe tools\install_cms.php` from the project root. This installer is CLI-only and preserves the other active plugins.
+For another SPIP installation, copy the theme and plugin, then enable **Derivara website content** under plugin management. Alternatively, run `C:\xampp\php\php.exe tools\install_cms.php` from the project root. This installer is CLI-only and preserves the other active plugins.
 
 The original one-time template conversion scripts have been retired after the CMS migration. They remain recoverable in Git history. The plugin retains the migrations needed to install or upgrade the site. All `tools/` HTTP access is denied.
 
@@ -251,7 +251,7 @@ Hosted delivery must be tested separately after configuring server mail.
 
 ### SMTP transport (Facteur 5.5.0)
 
-The Provenix plugin requires the official Facteur plugin (unmodified release from
+The Derivara plugin requires the official Facteur plugin (unmodified release from
 https://plugins.spip.net/facteur.html). Contact messages use its structured
 `from`, `nom_envoyeur`, `repondre_a`, and `nom_repondre_a` API fields.
 
@@ -259,7 +259,7 @@ Local Facteur settings in the local database use SMTP 127.0.0.1, port 25,
 no authentication and no encryption, exclusively for loopback Mailpit. These
 settings are not part of deployment archives.
 
-On hosting, activate Facteur and Provenix, then open
+On hosting, activate Facteur and Derivara, then open
 `ecrire/?exec=configurer_facteur`. Select SMTP and enter the secure outgoing
 server and port shown in cPanel > Email Accounts > Connect Devices. Enable
 authentication with the full mailbox username and enter its password privately
@@ -269,3 +269,25 @@ hosting, disable TLS verification, commit credentials, or import the local DB.
 Test real delivery and confirm Reply addresses only the visitor before declaring
 the hosted configuration complete. Previously received malformed messages will
 not be repaired by changing the sender configuration.
+
+## Derivara rebrand (1.6.0)
+
+The original supplied logo is preserved as `squelettes/assets/derivara-logo.svg`.
+The header, footer, and browser icon use this vector asset; its name and text
+remain separate so the wordmark is accessible and editable in SPIP.
+
+Plugin version/schema 1.6.0 migrates the existing shared content, mapped native
+articles, mapped sections, and site identity from Provenix to Derivara through
+SPIP APIs. It preserves unrelated editorial text and article IDs, removes the
+retired PX text fields, and sets the requested contact recipient to
+`niringiyimanaelie@gmail.com`. Internal plugin prefixes and configuration keys
+remain stable for compatibility. Re-running the migration is idempotent.
+
+Local preview remains at `http://localhost:8080/provenix/`. The domain and SMTP
+credentials are environment configuration: the migration does not change them.
+For hosting, connect `derivara.com`, configure HTTPS, update SPIP's public URL,
+apply the plugin update, and clear SPIP's cache. Set an authenticated sending
+provider that remains available after retiring the former mailbox. Changing the
+recipient to Gmail does not configure Gmail SMTP or authorize sending as Gmail.
+Local SMTP uses loopback Mailpit only and cannot deliver real messages.
+Keep the former domain available for redirects during the transition.

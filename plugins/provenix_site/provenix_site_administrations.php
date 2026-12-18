@@ -7,6 +7,7 @@ function provenix_site_upgrade($nom_meta_base_version, $version_cible)
 {
     include_spip("base/upgrade");
     include_spip("inc/provenix_articles");
+    include_spip("inc/provenix_rebrand");
     maj_plugin($nom_meta_base_version, $version_cible, [
         "create" => [
             ["provenix_site_initialiser"],
@@ -15,6 +16,7 @@ function provenix_site_upgrade($nom_meta_base_version, $version_cible)
             ["provenix_install_lineage_demo"],
             ["provenix_clean_diagram_content"],
             ["provenix_install_contact_form"],
+            ["provenix_rebrand_derivara"],
         ],
         "1.1.0" => [["provenix_migrate_articles"]],
         "1.2.0" => [
@@ -26,6 +28,7 @@ function provenix_site_upgrade($nom_meta_base_version, $version_cible)
         "1.4.0" => [["provenix_prepare_ontology"], ["provenix_migrate_articles"]],
         "1.4.1" => [["provenix_clean_diagram_content"]],
         "1.5.0" => [["provenix_install_contact_form"]],
+        "1.6.0" => [["provenix_rebrand_derivara"]],
     ]);
 }
 

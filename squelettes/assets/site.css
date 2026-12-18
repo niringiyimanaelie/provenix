@@ -113,15 +113,12 @@ p {
   letter-spacing: -1.2px;
   font-family: "Manrope", sans-serif;
 }
-.brand-mark {
-  background: linear-gradient(135deg, #8447d8, #5144b5);
-  color: #fff;
-  border-radius: 10px;
-  padding: 4px 8px;
-  font-size: 18px;
-  font-weight: 800;
-  letter-spacing: -1px;
-  line-height: 29px;
+.brand-logo {
+  display: block;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  object-fit: contain;
 }
 nav {
   display: flex;
@@ -753,6 +750,18 @@ nav a[aria-current]:after {
 }
 .footer-top a:hover {
   color: var(--purple);
+}
+.footer-top > div > a.footer-email {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.footer-email > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.footer-email > svg {
+  flex: 0 0 auto;
 }
 .footer-bottom {
   border-top: 1px solid var(--line);
